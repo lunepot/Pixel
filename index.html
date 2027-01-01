@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F3F0FA">
+  <meta name="description" content="Pixel — an original music player with a fictional catalog, radio, library, and listening recaps.">
+  <title>Pixel</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./css/app.css">
+</head>
+<body>
+  <div id="stage">
+    <div id="phone" role="application" aria-label="Pixel">
+      <div id="splash" class="splash" aria-hidden="false">
+        <div class="splash-mark" id="splashMark"></div>
+        <div class="splash-word">Pixel</div>
+        <div class="splash-sub">Sound, tiled.</div>
+      </div>
+
+      <header id="topChrome" class="top-chrome">
+        <button class="round-btn" id="btnBack" hidden aria-label="Back"></button>
+        <div class="inline-title" id="inlineTitle"></div>
+        <div class="top-actions" id="topActions"></div>
+      </header>
+
+      <main id="view" class="view" tabindex="-1"></main>
+
+      <div id="miniPlayer" class="mini-player" hidden>
+        <button class="mini-main" id="miniOpen" aria-label="Open now playing">
+          <span class="mini-art" id="miniArt"></span>
+          <span class="mini-meta">
+            <span class="mini-title" id="miniTitle">Nothing playing</span>
+            <span class="mini-artist" id="miniArtist"></span>
+          </span>
+        </button>
+        <button class="icon-btn" id="miniPlay" aria-label="Play"></button>
+        <button class="icon-btn" id="miniNext" aria-label="Next"></button>
+        <div class="mini-progress"><i id="miniProgress"></i></div>
+      </div>
+
+      <nav class="dock" aria-label="Primary">
+        <div class="tab-capsule" id="tabCapsule">
+          <div class="mob-track" id="mobTrack" role="tablist">
+            <div class="tab-lens-pill" aria-hidden="true"></div>
+            <button class="mob-tab" role="tab" data-tab="home" aria-label="Home"></button>
+            <button class="mob-tab" role="tab" data-tab="fresh" aria-label="Fresh"></button>
+            <button class="mob-tab" role="tab" data-tab="air" aria-label="Air"></button>
+            <button class="mob-tab" role="tab" data-tab="shelf" aria-label="Shelf"></button>
+          </div>
+        </div>
+        <button class="search-fab" id="searchFab" aria-label="Find"></button>
+      </nav>
+
+      <div id="nowPlaying" class="now-playing" hidden></div>
+      <div id="lyricsView" class="lyrics-view" hidden></div>
+      <div id="queueView" class="queue-view" hidden></div>
+      <div id="storyView" class="story-view" hidden></div>
+      <div id="sheetRoot"></div>
+      <div id="toastRoot" class="toast-root" aria-live="polite"></div>
+      <input type="file" id="photoPicker" accept="image/*" hidden>
+    </div>
+  </div>
+  <script src="./js/tabbar.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
