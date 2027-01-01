@@ -111,7 +111,7 @@ Audio: every track is synthesized in-browser with the Web Audio API (`js/audio.j
 
 - [x] Static files only, no bundler required
 - [x] GitHub Actions Pages workflow present at `.github/workflows/pages.yml`
-- [ ] GitHub Pages site live — depends on enabling Pages and deploying `main`
+- [ ] GitHub Pages site live — `main` and `gh-pages` are pushed, but enabling Pages returned 403 Resource not accessible by integration; `https://lunepot.github.io/Pixel/` still 404
 - [x] Out of scope left out: car integration, smartwatch/widgets
 
 ## Counts
